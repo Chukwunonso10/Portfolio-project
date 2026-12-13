@@ -608,7 +608,7 @@ button, input, textarea {
     border-color: var(--accent);
     color: var(--accent-light);
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.2);
+    box-shadow: 0  6px 20px rgba(245, 158, 11, 0.2);
 }
 
 /* Hero Media & Frame */
@@ -680,6 +680,7 @@ button, input, textarea {
     top: -15px;
     right: -20px;
     border-color: rgba(245, 158, 11, 0.3);
+
 }
 
 .floating-badge.badge-bottom {
@@ -687,6 +688,7 @@ button, input, textarea {
     left: -20px;
     border-color: rgba(99, 102, 241, 0.3);
     animation-delay: -2s;
+    
 }
 
 @keyframes float {
@@ -728,9 +730,7 @@ button, input, textarea {
     font-weight: 700;
 }
 
-/* ==========================================================================
-   ABOUT SECTION
-   ========================================================================== */
+
 #about {
     background-color: var(--bg-secondary);
     border-top: 1px solid var(--border-color);
@@ -850,9 +850,7 @@ button, input, textarea {
     font-size: 0.95rem;
 }
 
-/* ==========================================================================
-   SERVICES SECTION (#services)
-   ========================================================================== */
+
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -880,7 +878,7 @@ button, input, textarea {
     right: 0;
     height: 3px;
     background: linear-gradient(90deg, transparent, var(--accent), transparent);
-    opacity: 0;
+    opacity: 0; 
     transition: var(--transition);
 }
 
@@ -950,9 +948,7 @@ button, input, textarea {
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* ==========================================================================
-   SKILLS SECTION (#skill)
-   ========================================================================== */
+
 #skill {
     background-color: var(--bg-secondary);
 }
@@ -1004,6 +1000,7 @@ button, input, textarea {
     flex-direction: column;
     gap: 8px;
 }
+
 
 .skill-meta {
     display: flex;
@@ -1113,9 +1110,7 @@ button, input, textarea {
     transform: translateY(-2px);
 }
 
-/* ==========================================================================
-   PORTFOLIO / PROJECTS SECTION (#project)
-   ========================================================================== */
+
 #project {
     position: relative;
     overflow: hidden;
@@ -1138,11 +1133,14 @@ button, input, textarea {
     transition: var(--transition);
 }
 
+
 .project-card:hover {
     border-color: var(--border-hover);
     transform: translateY(-8px);
     box-shadow: var(--shadow-lg);
 }
+
+
 
 .project-thumbnail {
     position: relative;
@@ -1151,6 +1149,7 @@ button, input, textarea {
     overflow: hidden;
     background: #0f172a;
 }
+
 
 .project-thumbnail img {
     width: 100%;
@@ -1298,9 +1297,7 @@ button, input, textarea {
     border-radius: var(--radius-full) !important;
 }
 
-/* ==========================================================================
-   EXPERIENCE SECTION (#experience)
-   ========================================================================== */
+
 #experience {
     background-color: var(--bg-secondary);
 }
@@ -1832,6 +1829,7 @@ button, input, textarea {
 
     .channel-meta strong {
         overflow-wrap: anywhere;
+        /* white-space: wrap; */
     }
     .hero-title {
         font-size: 2.15rem;
